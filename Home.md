@@ -1,4 +1,4 @@
-##Welcome to the CrackingTheCodingInterview wiki!
+#Welcome to the CrackingTheCodingInterview wiki!
 
 ## Studying for a Tech Interview Sucks, so Here's a Cheat Sheet to Help
 
